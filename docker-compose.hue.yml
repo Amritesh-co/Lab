@@ -1,0 +1,13 @@
+services:
+  hue:
+    image: gethue/hue:4.10.0
+    platform: linux/amd64
+    container_name: hue
+    ports:
+      - "8888:8888"
+    depends_on:
+      - hive-server
+      - hive-metastore
+    networks:
+      - default
+    restart: unless-stopped

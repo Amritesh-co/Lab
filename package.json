@@ -1,0 +1,17 @@
+{
+  "name": "bds-hive-lab",
+  "version": "1.0.0",
+  "description": "Scripts to manage Hadoop + Hive lab stack via npm",
+  "scripts": {
+    "start:hive": "docker-compose up -d",
+    "stop:hive": "docker-compose down",
+    "status:hive": "docker-compose ps",
+    "logs:hive": "docker-compose logs --tail=80 hive-metastore hive-server",
+    "start:hue": "docker-compose -f docker-compose.yml -f docker-compose.hue.yml up -d",
+    "stop:hue": "docker-compose -f docker-compose.yml -f docker-compose.hue.yml stop hue",
+    "status:hue": "docker-compose -f docker-compose.yml -f docker-compose.hue.yml ps hue",
+    "logs:hue": "docker-compose -f docker-compose.yml -f docker-compose.hue.yml logs --tail=120 hue"
+  },
+  "author": "",
+  "license": "MIT"
+}
